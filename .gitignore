@@ -20,3 +20,10 @@ env/
 
 # Streamlit secrets (none are needed, but never commit them)
 .streamlit/secrets.toml
+
+# LangChain learning venv
+langchain-env/
+
+# Separate repos (customer-support-agent, ai-agent-learning) and key notes
+AI Agents Learning /
+*.rtf
